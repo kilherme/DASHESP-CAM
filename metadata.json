@@ -1,6 +1,6 @@
 {
-  "name": "VigiaCam",
-  "description": "Dashcam inteligente com gravação contínua em loop de 1 minuto, detecção de impactos por acelerômetro, suporte a ESP32-CAM Wi-Fi e galeria de eventos críticos.",
+  "name": "DashESP-CAM",
+  "description": "Dashcam Android com gravação contínua em loop ajustável (30s a 5m), resolução configurável (480p a 4K), detecção de impactos por acelerômetro, suporte a ESP32-CAM Wi-Fi e galeria de eventos críticos.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

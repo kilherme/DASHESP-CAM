@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">VigiaCam</string>
+    <string name="app_name">DashESP-CAM</string>
 
     <!-- Navigation -->
     <string name="nav_camera">Câmera</string>
@@ -25,7 +25,7 @@
     <string name="action_retry_connection">Reconectar</string>
     <string name="action_share_latest">Compartilhar</string>
     <string name="camera_permission_title">Acesso à câmera principal</string>
-    <string name="camera_permission_desc">O VigiaCam precisa da câmera principal para gravar segmentos contínuos de 1 minuto com proteção contra sobrescrita.</string>
+    <string name="camera_permission_desc">O DashESP-CAM precisa da câmera principal para gravar segmentos contínuos com proteção contra sobrescrita.</string>
     <string name="espcam_offline_title">ESP32-CAM desconectada</string>
     <string name="espcam_offline_desc">Conecte o celular ao Wi-Fi da câmera traseira (ex.: 192.168.4.1:81/stream) ou ajuste o endereço IP em Ajustes.</string>
     <string name="event_impact_detected">Impacto detectado! Vídeo protegido.</string>
@@ -130,5 +130,5 @@
     <string name="theme_dark">Escuro</string>
     <string name="theme_system">Sistema</string>
     <string name="theme_light">Claro</string>
-    <string name="settings_version_label">VigiaCam 1.1 • Dual-Cam Local</string>
+    <string name="settings_version_label">DashESP-CAM 1.1 • Dual-Cam Local</string>
 </resources>

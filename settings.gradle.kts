@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "VigiaCam"
+rootProject.name = "DashESP-CAM"
 
 include(":app")
