@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">VigiaCam</string>
+
+    <!-- Navigation -->
+    <string name="nav_camera">Câmera</string>
+    <string name="nav_gallery">Galeria</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Camera Screen -->
+    <string name="source_phone_rear">Câmera Principal</string>
+    <string name="source_esp_cam">ESP32-CAM Traseira</string>
+    <string name="status_rec">REC</string>
+    <string name="status_standby">EM ESPERA</string>
+    <string name="status_protected">PROTEGIDO</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_connected">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_error">Erro de conexão</string>
+    <string name="action_start_recording">Iniciar gravação</string>
+    <string name="action_stop_recording">Parar gravação</string>
+    <string name="action_lock_clip">Proteger</string>
+    <string name="action_clip_locked">Protegido</string>
+    <string name="action_grant_camera">Permitir Câmera</string>
+    <string name="action_open_settings">Ajustes Wi-Fi</string>
+    <string name="action_retry_connection">Reconectar</string>
+    <string name="action_share_latest">Compartilhar</string>
+    <string name="camera_permission_title">Acesso à câmera principal</string>
+    <string name="camera_permission_desc">O VigiaCam precisa da câmera principal para gravar segmentos contínuos de 1 minuto com proteção contra sobrescrita.</string>
+    <string name="espcam_offline_title">ESP32-CAM desconectada</string>
+    <string name="espcam_offline_desc">Conecte o celular ao Wi-Fi da câmera traseira (ex.: 192.168.4.1:81/stream) ou ajuste o endereço IP em Ajustes.</string>
+    <string name="event_impact_detected">Impacto detectado! Vídeo protegido.</string>
+    <string name="event_hard_brake_detected">Freada brusca! Vídeo protegido.</string>
+    <string name="event_manual_lock">Vídeo protegido manualmente.</string>
+    <string name="segment_label">Segmento %1$s / %2$s</string>
+    <string name="g_force_readout">%.2f G</string>
+    <string name="loop_active_label">Loop 1m ativo</string>
+    <string name="audio_on_cd">Áudio ativado</string>
+    <string name="audio_off_cd">Áudio desativado</string>
+    <string name="switch_source_cd">Alternar fonte de câmera</string>
+    <string name="last_clip_cd">Abrir último vídeo</string>
+    <string name="peak_g_label">Pico %1$.2f G</string>
+    <string name="sensor_unavailable">Acelerômetro indisponível neste aparelho</string>
+
+    <!-- Gallery Screen -->
+    <string name="gallery_title">Galeria</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_critical">Críticos</string>
+    <string name="filter_loop">Contínuos</string>
+    <string name="date_today">Hoje</string>
+    <string name="date_yesterday">Ontem</string>
+    <string name="gallery_empty_title">Nenhum vídeo salvo</string>
+    <string name="gallery_empty_desc">Inicie a gravação na aba Câmera. Cada minuto é salvo automaticamente em loop.</string>
+    <string name="gallery_critical_empty_title">Nenhum evento crítico</string>
+    <string name="gallery_critical_empty_desc">Impactos, freadas bruscas e vídeos travados manualmente aparecem aqui protegidos contra sobrescrita.</string>
+    <string name="storage_summary_label">%1$s / %2$s</string>
+    <string name="storage_protected_label">%1$s protegidos</string>
+    <string name="storage_loop_label">%1$s em loop</string>
+    <string name="storage_warning_full">Vídeos protegidos ocupam quase todo o limite configurado.</string>
+    <string name="event_type_impact">Impacto</string>
+    <string name="event_type_hard_brake">Freada brusca</string>
+    <string name="event_type_manual">Protegido</string>
+    <string name="event_type_loop">Contínuo</string>
+    <string name="action_play">Reproduzir</string>
+    <string name="action_share">Compartilhar</string>
+    <string name="action_protect">Proteger</string>
+    <string name="action_unprotect">Liberar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm_delete">Excluir</string>
+    <string name="delete_dialog_title">Excluir vídeo?</string>
+    <string name="delete_dialog_desc">O arquivo será removido permanentemente do dispositivo.</string>
+    <string name="share_chooser_title">Compartilhar vídeo da Dashcam</string>
+    <string name="share_error">Não foi possível compartilhar este arquivo.</string>
+    <string name="cleanup_dialog_action">Limpar não protegidos</string>
+    <string name="cleanup_done">%1$d vídeo(s) contínuo(s) removido(s).</string>
+    <string name="file_missing">Arquivo não encontrado no dispositivo.</string>
+
+    <!-- Player Screen -->
+    <string name="player_back_cd">Voltar para galeria</string>
+    <string name="player_play_cd">Reproduzir vídeo</string>
+    <string name="player_pause_cd">Pausar vídeo</string>
+    <string name="player_replay_cd">Reiniciar vídeo</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_section_espcam">Câmeras (Principal e Traseira)</string>
+    <string name="settings_main_cam_title">Câmera Principal (Frente do carro)</string>
+    <string name="settings_rear_cam_title">Câmera Traseira do carro</string>
+    <string name="settings_rear_enable_title">Ativar segunda câmera</string>
+    <string name="settings_rear_enable_desc">Grava simultaneamente as duas câmeras em segmentos separados.</string>
+    <string name="input_phone_back">Cel. Traseira</string>
+    <string name="input_phone_front">Cel. Frontal</string>
+    <string name="input_esp_cam">ESP32-CAM</string>
+    <string name="layout_primary">Principal</string>
+    <string name="layout_rear">Traseira</string>
+    <string name="filter_primary">Principal</string>
+    <string name="filter_rear">Traseira</string>
+    <string name="settings_espcam_url_label">URL do stream MJPEG</string>
+    <string name="settings_espcam_url_hint">http://192.168.4.1:81/stream</string>
+    <string name="settings_espcam_test">Testar conexão</string>
+    <string name="settings_espcam_save">Salvar URL</string>
+    <string name="settings_espcam_saved">Endereço ESP32-CAM salvo.</string>
+    <string name="settings_espcam_guide_title">Como conectar 1 ou 2 ESP32-CAM</string>
+    <string name="settings_espcam_guide_body">1. Carregue o firmware CameraWebServer (ou AP MJPEG) em cada ESP32-CAM.\n2. Para duas ESP32-CAM ao mesmo tempo, conecte ambas ao mesmo roteador Wi-Fi ou hotspot do celular com IPs diferentes (ex.: 192.168.4.1:81/stream e 192.168.4.2:81/stream).\n3. Você também pode usar as duas câmeras do celular simultaneamente (se o aparelho suportar) ou combinar celular + ESP32-CAM.</string>
+    <string name="settings_section_sensor">Sensor de Impacto (Acelerômetro)</string>
+    <string name="settings_auto_lock_title">Proteção automática</string>
+    <string name="settings_auto_lock_desc">Salva permanentemente o vídeo atual das câmeras ativas ao detectar batida ou freada brusca.</string>
+    <string name="settings_sensitivity_label">Sensibilidade de impacto</string>
+    <string name="sensitivity_high">Alta</string>
+    <string name="sensitivity_medium">Média</string>
+    <string name="sensitivity_low">Baixa</string>
+    <string name="settings_threshold_value">Limiar atual: %1$.1f G</string>
+    <string name="settings_brake_threshold_value">Freada brusca: %1$.1f G</string>
+    <string name="settings_live_sensor_label">Leitura em tempo real</string>
+    <string name="settings_reset_peak">Zerar pico</string>
+    <string name="settings_section_storage">Gravação em Loop e Armazenamento</string>
+    <string name="settings_storage_limit_label">Limite de armazenamento</string>
+    <string name="settings_storage_free_device">Espaço livre no aparelho: %1$s</string>
+    <string name="settings_overwrite_note">Quando o limite é atingido, apenas os vídeos contínuos mais antigos são sobrescritos. Vídeos protegidos nunca são apagados automaticamente.</string>
+    <string name="settings_section_recording">Captura</string>
+    <string name="settings_segment_duration_label">Tempo de gravação por vídeo</string>
+    <string name="settings_segment_duration_desc">Define a duração de cada arquivo contínuo no loop (30s, 1m, 2m ou 5m).</string>
+    <string name="settings_resolution_label">Resolução de captura</string>
+    <string name="settings_resolution_desc">Ajusta a qualidade dos novos vídeos. Se a câmera não suportar a opção escolhida, usa a mais próxima disponível.</string>
+    <string name="settings_audio_title">Gravar áudio</string>
+    <string name="settings_audio_desc">Incluir áudio do microfone nos vídeos da câmera principal do celular.</string>
+    <string name="settings_auto_start_title">Iniciar gravação ao abrir</string>
+    <string name="settings_auto_start_desc">Começa automaticamente o loop de 1 minuto quando a câmera estiver pronta.</string>
+    <string name="settings_section_appearance">Aparência</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="settings_version_label">VigiaCam 1.1 • Dual-Cam Local</string>
+</resources>
